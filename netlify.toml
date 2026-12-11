@@ -1,0 +1,3 @@
+[build]
+command = "mkdir -p public && cat portfolio-parts/* | base64 -d > /tmp/quoara-portfolio.zip && unzip -t /tmp/quoara-portfolio.zip && unzip -o /tmp/quoara-portfolio.zip -d public"
+publish = "public"
